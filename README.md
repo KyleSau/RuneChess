@@ -4,7 +4,9 @@ Multiplayer RuneScape-themed chess. The **Go server** is authoritative — clien
 
 Forked from [RuneBox](https://github.com/KyleSau/RuneBox) — chess combat visuals only; no world editor or creator.
 
-![Chess sandbox](https://raw.githubusercontent.com/KyleSau/RuneBox/main/showcase.png)
+![RuneChess title screen](title-screen.png)
+
+![RuneChess board](showcase.png)
 
 ## Architecture
 
