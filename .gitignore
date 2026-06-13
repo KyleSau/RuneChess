@@ -1,0 +1,21 @@
+# Cache / local assets (not in repo)
+cache/
+*.dat
+*.idx*
+
+# Env
+.env
+.env.local
+
+# Go
+/bin/
+*.exe
+*.exe~
+
+# IDE
+.cursor/
+.DS_Store
+
+# Docs except README
+*.md
+!/README.md

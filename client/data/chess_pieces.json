@@ -1,0 +1,2605 @@
+{
+  "w": {
+    "K": {
+      "name": "White King",
+      "base": 212,
+      "models": [
+        232,
+        306,
+        164,
+        179,
+        268,
+        185,
+        246,
+        318,
+        192,
+        323
+      ],
+      "recolors": [
+        {
+          "src": 10128,
+          "dst": 70
+        },
+        {
+          "src": 6798,
+          "dst": 8
+        },
+        {
+          "src": 61,
+          "dst": 107
+        },
+        {
+          "src": 22430,
+          "dst": 127
+        },
+        {
+          "src": 4626,
+          "dst": 70
+        },
+        {
+          "src": 57,
+          "dst": 107
+        },
+        {
+          "src": 0,
+          "dst": 0
+        },
+        {
+          "src": 4550,
+          "dst": 4550
+        },
+        {
+          "src": 12,
+          "dst": 12
+        },
+        {
+          "src": 24,
+          "dst": 24
+        },
+        {
+          "src": 41,
+          "dst": 127
+        },
+        {
+          "src": 8741,
+          "dst": 8741
+        },
+        {
+          "src": 10004,
+          "dst": 70
+        },
+        {
+          "src": 12224,
+          "dst": 127
+        },
+        {
+          "src": 926,
+          "dst": 127
+        },
+        {
+          "src": 6032,
+          "dst": 0
+        },
+        {
+          "src": 7700,
+          "dst": 127
+        },
+        {
+          "src": 11200,
+          "dst": 11200
+        }
+      ],
+      "modelParts": [
+        {
+          "id": 232,
+          "missing": false,
+          "faceCount": 137,
+          "slots": [
+            {
+              "src": 0,
+              "dst": 0,
+              "srcRgb": "#000001",
+              "dstRgb": "#000001",
+              "recolored": false
+            },
+            {
+              "src": 61,
+              "dst": 107,
+              "srcRgb": "#908086",
+              "dstRgb": "#d8d8db",
+              "recolored": true
+            },
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            }
+          ]
+        },
+        {
+          "id": 306,
+          "missing": false,
+          "faceCount": 196,
+          "slots": [
+            {
+              "src": 12,
+              "dst": 12,
+              "srcRgb": "#202023",
+              "dstRgb": "#202023",
+              "recolored": false
+            },
+            {
+              "src": 24,
+              "dst": 24,
+              "srcRgb": "#40383f",
+              "dstRgb": "#40383f",
+              "recolored": false
+            },
+            {
+              "src": 41,
+              "dst": 127,
+              "srcRgb": "#686060",
+              "dstRgb": "#686060",
+              "recolored": true
+            },
+            {
+              "src": 61,
+              "dst": 107,
+              "srcRgb": "#908086",
+              "dstRgb": "#d8d8db",
+              "recolored": true
+            },
+            {
+              "src": 8741,
+              "dst": 8741,
+              "srcRgb": "#807030",
+              "dstRgb": "#807030",
+              "recolored": false
+            }
+          ]
+        },
+        {
+          "id": 164,
+          "missing": false,
+          "faceCount": 76,
+          "slots": [
+            {
+              "src": 41,
+              "dst": 127,
+              "srcRgb": "#686060",
+              "dstRgb": "#686060",
+              "recolored": true
+            },
+            {
+              "src": 61,
+              "dst": 107,
+              "srcRgb": "#908086",
+              "dstRgb": "#d8d8db",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 179,
+          "missing": false,
+          "faceCount": 76,
+          "slots": [
+            {
+              "src": 10004,
+              "dst": 70,
+              "srcRgb": "#58500e",
+              "dstRgb": "#58500e",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 268,
+          "missing": false,
+          "faceCount": 153,
+          "slots": [
+            {
+              "src": 41,
+              "dst": 127,
+              "srcRgb": "#686060",
+              "dstRgb": "#686060",
+              "recolored": true
+            },
+            {
+              "src": 57,
+              "dst": 107,
+              "srcRgb": "#88787e",
+              "dstRgb": "#d8d8db",
+              "recolored": true
+            },
+            {
+              "src": 61,
+              "dst": 107,
+              "srcRgb": "#908086",
+              "dstRgb": "#d8d8db",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 185,
+          "missing": false,
+          "faceCount": 85,
+          "slots": [
+            {
+              "src": 4626,
+              "dst": 70,
+              "srcRgb": "#48301a",
+              "dstRgb": "#a09096",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 246,
+          "missing": false,
+          "faceCount": 10,
+          "slots": [
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            }
+          ]
+        },
+        {
+          "id": 318,
+          "missing": false,
+          "faceCount": 7,
+          "slots": [
+            {
+              "src": 22430,
+              "dst": 127,
+              "srcRgb": "#00800a",
+              "dstRgb": "#f8180f",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 192,
+          "missing": false,
+          "faceCount": 102,
+          "slots": [
+            {
+              "src": 12224,
+              "dst": 127,
+              "srcRgb": "#e8f80f",
+              "dstRgb": "#e8f80f",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 323,
+          "missing": false,
+          "faceCount": 162,
+          "slots": [
+            {
+              "src": 926,
+              "dst": 127,
+              "srcRgb": "#801007",
+              "dstRgb": "#801007",
+              "recolored": true
+            },
+            {
+              "src": 6032,
+              "dst": 0,
+              "srcRgb": "#503005",
+              "dstRgb": "#503005",
+              "recolored": true
+            },
+            {
+              "src": 7700,
+              "dst": 127,
+              "srcRgb": "#50401d",
+              "dstRgb": "#50401d",
+              "recolored": true
+            },
+            {
+              "src": 11200,
+              "dst": 11200,
+              "srcRgb": "#f8f00f",
+              "dstRgb": "#f8f00f",
+              "recolored": false
+            }
+          ]
+        }
+      ]
+    },
+    "Q": {
+      "name": "White Queen",
+      "base": 2578,
+      "models": [
+        368,
+        390,
+        7010,
+        3194,
+        7005,
+        353,
+        440,
+        3331
+      ],
+      "recolors": [
+        {
+          "src": 6798,
+          "dst": 16236
+        },
+        {
+          "src": 926,
+          "dst": 127
+        },
+        {
+          "src": 0,
+          "dst": 0
+        },
+        {
+          "src": 4550,
+          "dst": 4569
+        },
+        {
+          "src": 9529,
+          "dst": 127
+        },
+        {
+          "src": 10324,
+          "dst": 10324
+        },
+        {
+          "src": 127,
+          "dst": 127
+        },
+        {
+          "src": 43072,
+          "dst": 127
+        },
+        {
+          "src": 16,
+          "dst": 16
+        },
+        {
+          "src": 528,
+          "dst": 528
+        },
+        {
+          "src": 3226,
+          "dst": 3226
+        },
+        {
+          "src": 10270,
+          "dst": 15721
+        },
+        {
+          "src": 10283,
+          "dst": 127
+        },
+        {
+          "src": 61,
+          "dst": 127
+        },
+        {
+          "src": 4626,
+          "dst": 127
+        },
+        {
+          "src": 21547,
+          "dst": 21547
+        },
+        {
+          "src": 908,
+          "dst": 908
+        },
+        {
+          "src": 25238,
+          "dst": 127
+        },
+        {
+          "src": 12224,
+          "dst": 127
+        }
+      ],
+      "modelParts": [
+        {
+          "id": 363,
+          "missing": false,
+          "faceCount": 52,
+          "slots": [
+            {
+              "src": 926,
+              "dst": 127,
+              "srcRgb": "#801007",
+              "dstRgb": "#2828a7",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 390,
+          "missing": false,
+          "faceCount": 138,
+          "slots": [
+            {
+              "src": 0,
+              "dst": 0,
+              "srcRgb": "#000001",
+              "dstRgb": "#000001",
+              "recolored": false
+            },
+            {
+              "src": 4550,
+              "dst": 4569,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": true
+            },
+            {
+              "src": 6798,
+              "dst": 16236,
+              "srcRgb": "#40300f",
+              "dstRgb": "#18a009",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 7010,
+          "missing": false,
+          "faceCount": 108,
+          "slots": [
+            {
+              "src": 4550,
+              "dst": 4569,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": true
+            },
+            {
+              "src": 9529,
+              "dst": 127,
+              "srcRgb": "#a09862",
+              "dstRgb": "#a09862",
+              "recolored": true
+            },
+            {
+              "src": 10324,
+              "dst": 10324,
+              "srcRgb": "#b8b8b1",
+              "dstRgb": "#b8b8b1",
+              "recolored": false
+            }
+          ]
+        },
+        {
+          "id": 3194,
+          "missing": false,
+          "faceCount": 128,
+          "slots": [
+            {
+              "src": 127,
+              "dst": 127,
+              "srcRgb": "#f8f8fd",
+              "dstRgb": "#f8f8fd",
+              "recolored": false
+            }
+          ]
+        },
+        {
+          "id": 7005,
+          "missing": false,
+          "faceCount": 94,
+          "slots": [
+            {
+              "src": 4550,
+              "dst": 4569,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": true
+            },
+            {
+              "src": 9529,
+              "dst": 127,
+              "srcRgb": "#a09862",
+              "dstRgb": "#a09862",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 353,
+          "missing": false,
+          "faceCount": 60,
+          "slots": [
+            {
+              "src": 4550,
+              "dst": 4569,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": true
+            },
+            {
+              "src": 43072,
+              "dst": 127,
+              "srcRgb": "#88889a",
+              "dstRgb": "#88889a",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 8754,
+          "missing": false,
+          "faceCount": 141,
+          "slots": [
+            {
+              "src": 3226,
+              "dst": 3226,
+              "srcRgb": "#50403c",
+              "dstRgb": "#50403c",
+              "recolored": false
+            },
+            {
+              "src": 10270,
+              "dst": 15721,
+              "srcRgb": "#50504b",
+              "dstRgb": "#50504b",
+              "recolored": true
+            },
+            {
+              "src": 10283,
+              "dst": 127,
+              "srcRgb": "#686864",
+              "dstRgb": "#686864",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 3331,
+          "missing": false,
+          "faceCount": 137,
+          "slots": [
+            {
+              "src": 61,
+              "dst": 127,
+              "srcRgb": "#908086",
+              "dstRgb": "#908086",
+              "recolored": true
+            },
+            {
+              "src": 4626,
+              "dst": 127,
+              "srcRgb": "#48301a",
+              "dstRgb": "#48301a",
+              "recolored": true
+            },
+            {
+              "src": 21547,
+              "dst": 21547,
+              "srcRgb": "#606864",
+              "dstRgb": "#606864",
+              "recolored": false
+            }
+          ]
+        },
+        {
+          "id": 440,
+          "missing": false,
+          "slots": [
+            {
+              "src": 0,
+              "dst": 0,
+              "srcRgb": "#000001",
+              "dstRgb": "#000001",
+              "recolored": true
+            },
+            {
+              "src": 908,
+              "dst": 908,
+              "srcRgb": "#400003",
+              "dstRgb": "#400003",
+              "recolored": false
+            },
+            {
+              "src": 25238,
+              "dst": 127,
+              "srcRgb": "#10582f",
+              "dstRgb": "#10582f",
+              "recolored": true
+            }
+          ],
+          "faceCount": 88
+        },
+        {
+          "id": 368,
+          "missing": false,
+          "slots": [
+            {
+              "src": 12224,
+              "dst": 127,
+              "srcRgb": "#e8f80f",
+              "dstRgb": "#e8f80f",
+              "recolored": true
+            }
+          ],
+          "faceCount": 102
+        }
+      ]
+    },
+    "R": {
+      "name": "White golem",
+      "base": 3026,
+      "models": [
+        6146,
+        6148,
+        6150
+      ],
+      "recolors": [
+        {
+          "src": 4521,
+          "dst": 127
+        },
+        {
+          "src": 4391,
+          "dst": 127
+        },
+        {
+          "src": 5413,
+          "dst": 127
+        },
+        {
+          "src": 6435,
+          "dst": 127
+        },
+        {
+          "src": 8481,
+          "dst": 127
+        },
+        {
+          "src": 61,
+          "dst": 127
+        },
+        {
+          "src": 0,
+          "dst": 127
+        }
+      ],
+      "modelParts": [
+        {
+          "id": 6146,
+          "missing": false,
+          "faceCount": 150,
+          "slots": [
+            {
+              "src": 0,
+              "dst": 127,
+              "srcRgb": "#000001",
+              "dstRgb": "#000001",
+              "recolored": true
+            },
+            {
+              "src": 61,
+              "dst": 127,
+              "srcRgb": "#908086",
+              "dstRgb": "#68603f",
+              "recolored": true
+            },
+            {
+              "src": 4391,
+              "dst": 127,
+              "srcRgb": "#785848",
+              "dstRgb": "#60482f",
+              "recolored": true
+            },
+            {
+              "src": 4521,
+              "dst": 127,
+              "srcRgb": "#886040",
+              "dstRgb": "#50381d",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 6148,
+          "missing": false,
+          "faceCount": 204,
+          "slots": [
+            {
+              "src": 61,
+              "dst": 127,
+              "srcRgb": "#908086",
+              "dstRgb": "#68603f",
+              "recolored": true
+            },
+            {
+              "src": 5413,
+              "dst": 127,
+              "srcRgb": "#705845",
+              "dstRgb": "#60482f",
+              "recolored": true
+            },
+            {
+              "src": 6435,
+              "dst": 127,
+              "srcRgb": "#685843",
+              "dstRgb": "#584022",
+              "recolored": true
+            },
+            {
+              "src": 8481,
+              "dst": 127,
+              "srcRgb": "#68603f",
+              "dstRgb": "#50381d",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 6150,
+          "missing": false,
+          "faceCount": 150,
+          "slots": [
+            {
+              "src": 61,
+              "dst": 127,
+              "srcRgb": "#908086",
+              "dstRgb": "#68603f",
+              "recolored": true
+            },
+            {
+              "src": 4391,
+              "dst": 127,
+              "srcRgb": "#785848",
+              "dstRgb": "#60482f",
+              "recolored": true
+            },
+            {
+              "src": 5413,
+              "dst": 127,
+              "srcRgb": "#705845",
+              "dstRgb": "#60482f",
+              "recolored": true
+            },
+            {
+              "src": 6435,
+              "dst": 127,
+              "srcRgb": "#685843",
+              "dstRgb": "#584022",
+              "recolored": true
+            },
+            {
+              "src": 8481,
+              "dst": 127,
+              "srcRgb": "#68603f",
+              "dstRgb": "#50381d",
+              "recolored": true
+            }
+          ]
+        }
+      ]
+    },
+    "B": {
+      "name": "White wizard",
+      "base": 172,
+      "models": [
+        208,
+        181,
+        251,
+        292,
+        170,
+        176,
+        265,
+        6135,
+        6132
+      ],
+      "recolors": [
+        {
+          "src": 25238,
+          "dst": 127
+        },
+        {
+          "src": 8741,
+          "dst": 127
+        },
+        {
+          "src": 6798,
+          "dst": 127
+        },
+        {
+          "src": 0,
+          "dst": 0
+        },
+        {
+          "src": 4550,
+          "dst": 4550
+        },
+        {
+          "src": 61,
+          "dst": 61
+        },
+        {
+          "src": 4626,
+          "dst": 127
+        },
+        {
+          "src": 43072,
+          "dst": 43072
+        },
+        {
+          "src": 908,
+          "dst": 908
+        },
+        {
+          "src": 7073,
+          "dst": 7073
+        },
+        {
+          "src": 9019,
+          "dst": 9019
+        },
+        {
+          "src": 49054,
+          "dst": 127
+        }
+      ],
+      "modelParts": [
+        {
+          "id": 208,
+          "missing": false,
+          "faceCount": 128,
+          "slots": [
+            {
+              "src": 0,
+              "dst": 0,
+              "srcRgb": "#000001",
+              "dstRgb": "#000001",
+              "recolored": false
+            },
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 8741,
+              "dst": 127,
+              "srcRgb": "#807030",
+              "dstRgb": "#28281b",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 181,
+          "missing": false,
+          "faceCount": 69,
+          "slots": [
+            {
+              "src": 61,
+              "dst": 61,
+              "srcRgb": "#908086",
+              "dstRgb": "#908086",
+              "recolored": false
+            },
+            {
+              "src": 4626,
+              "dst": 127,
+              "srcRgb": "#48301a",
+              "dstRgb": "#48301a",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 251,
+          "missing": false,
+          "faceCount": 17,
+          "slots": [
+            {
+              "src": 6798,
+              "dst": 127,
+              "srcRgb": "#40300f",
+              "dstRgb": "#28281b",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 292,
+          "missing": false,
+          "faceCount": 50,
+          "slots": [
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 8741,
+              "dst": 127,
+              "srcRgb": "#807030",
+              "dstRgb": "#28281b",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 170,
+          "missing": false,
+          "faceCount": 84,
+          "slots": [
+            {
+              "src": 8741,
+              "dst": 127,
+              "srcRgb": "#807030",
+              "dstRgb": "#28281b",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 176,
+          "missing": false,
+          "faceCount": 60,
+          "slots": [
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 43072,
+              "dst": 43072,
+              "srcRgb": "#88889a",
+              "dstRgb": "#88889a",
+              "recolored": false
+            }
+          ]
+        },
+        {
+          "id": 265,
+          "missing": false,
+          "faceCount": 88,
+          "slots": [
+            {
+              "src": 0,
+              "dst": 0,
+              "srcRgb": "#000001",
+              "dstRgb": "#000001",
+              "recolored": false
+            },
+            {
+              "src": 908,
+              "dst": 908,
+              "srcRgb": "#400003",
+              "dstRgb": "#400003",
+              "recolored": false
+            },
+            {
+              "src": 25238,
+              "dst": 127,
+              "srcRgb": "#10582f",
+              "dstRgb": "#28281b",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 6135,
+          "missing": false,
+          "faceCount": 74,
+          "slots": [
+            {
+              "src": 7073,
+              "dst": 7073,
+              "srcRgb": "#906009",
+              "dstRgb": "#906009",
+              "recolored": false
+            },
+            {
+              "src": 9019,
+              "dst": 9019,
+              "srcRgb": "#d8b823",
+              "dstRgb": "#d8b823",
+              "recolored": false
+            },
+            {
+              "src": 49054,
+              "dst": 127,
+              "srcRgb": "#480087",
+              "dstRgb": "#f8f8fd",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 6132,
+          "missing": false,
+          "faceCount": 141,
+          "slots": [
+            {
+              "src": 45,
+              "dst": 45,
+              "srcRgb": "#706868",
+              "dstRgb": "#706868",
+              "recolored": false
+            },
+            {
+              "src": 61,
+              "dst": 61,
+              "srcRgb": "#908086",
+              "dstRgb": "#908086",
+              "recolored": false
+            },
+            {
+              "src": 9019,
+              "dst": 9019,
+              "srcRgb": "#d8b823",
+              "dstRgb": "#d8b823",
+              "recolored": false
+            },
+            {
+              "src": 49054,
+              "dst": 127,
+              "srcRgb": "#480087",
+              "dstRgb": "#f8f8fd",
+              "recolored": true
+            }
+          ]
+        }
+      ]
+    },
+    "P": {
+      "name": "White Pawn",
+      "base": 160,
+      "models": [
+        2909,
+        2899,
+        2918
+      ],
+      "recolors": [
+        {
+          "src": 22426,
+          "dst": 127
+        },
+        {
+          "src": 908,
+          "dst": 908
+        },
+        {
+          "src": 4550,
+          "dst": 4550
+        },
+        {
+          "src": 11162,
+          "dst": 127
+        },
+        {
+          "src": 22424,
+          "dst": 127
+        },
+        {
+          "src": 0,
+          "dst": 0
+        }
+      ],
+      "modelParts": [
+        {
+          "id": 2909,
+          "missing": false,
+          "faceCount": 148,
+          "slots": [
+            {
+              "src": 908,
+              "dst": 908,
+              "srcRgb": "#400003",
+              "dstRgb": "#400003",
+              "recolored": false
+            },
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 11162,
+              "dst": 127,
+              "srcRgb": "#787007",
+              "dstRgb": "#787007",
+              "recolored": true
+            },
+            {
+              "src": 22424,
+              "dst": 127,
+              "srcRgb": "#007009",
+              "dstRgb": "#007009",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 2899,
+          "missing": false,
+          "faceCount": 289,
+          "slots": [
+            {
+              "src": 0,
+              "dst": 0,
+              "srcRgb": "#000001",
+              "dstRgb": "#000001",
+              "recolored": false
+            },
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 22426,
+              "dst": 127,
+              "srcRgb": "#007809",
+              "dstRgb": "#90b0b6",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 2918,
+          "missing": false,
+          "faceCount": 104,
+          "slots": [
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 22426,
+              "dst": 127,
+              "srcRgb": "#007809",
+              "dstRgb": "#90b0b6",
+              "recolored": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "b": {
+    "K": {
+      "name": "Black King",
+      "base": 648,
+      "models": [
+        192,
+        215,
+        246,
+        292,
+        323,
+        162,
+        176,
+        8778,
+        181,
+        4391
+      ],
+      "recolors": [
+        {
+          "src": 12224,
+          "dst": 1035
+        },
+        {
+          "src": 8741,
+          "dst": 1035
+        },
+        {
+          "src": 43072,
+          "dst": 9026
+        },
+        {
+          "src": 4626,
+          "dst": 908
+        },
+        {
+          "src": 8078,
+          "dst": 908
+        },
+        {
+          "src": 25238,
+          "dst": 1035
+        },
+        {
+          "src": 0,
+          "dst": 1035
+        },
+        {
+          "src": 4550,
+          "dst": 4550
+        },
+        {
+          "src": 6798,
+          "dst": 1035
+        },
+        {
+          "src": 926,
+          "dst": 1035
+        },
+        {
+          "src": 6032,
+          "dst": 1035
+        },
+        {
+          "src": 7700,
+          "dst": 1035
+        },
+        {
+          "src": 11200,
+          "dst": 11200
+        },
+        {
+          "src": 908,
+          "dst": 908
+        },
+        {
+          "src": 61,
+          "dst": 61
+        },
+        {
+          "src": 7719,
+          "dst": 908
+        },
+        {
+          "src": 8084,
+          "dst": 1546
+        }
+      ],
+      "modelParts": [
+        {
+          "id": 192,
+          "missing": false,
+          "faceCount": 102,
+          "slots": [
+            {
+              "src": 12224,
+              "dst": 1035,
+              "srcRgb": "#e8f80f",
+              "dstRgb": "#e8c82f",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 215,
+          "missing": false,
+          "faceCount": 149,
+          "slots": [
+            {
+              "src": 0,
+              "dst": 1035,
+              "srcRgb": "#000001",
+              "dstRgb": "#000001",
+              "recolored": false
+            },
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 6798,
+              "dst": 1035,
+              "srcRgb": "#40300f",
+              "dstRgb": "#40300f",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 246,
+          "missing": false,
+          "faceCount": 10,
+          "slots": [
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            }
+          ]
+        },
+        {
+          "id": 292,
+          "missing": false,
+          "faceCount": 50,
+          "slots": [
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 8741,
+              "dst": 1035,
+              "srcRgb": "#807030",
+              "dstRgb": "#a01009",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 323,
+          "missing": false,
+          "faceCount": 162,
+          "slots": [
+            {
+              "src": 926,
+              "dst": 1035,
+              "srcRgb": "#801007",
+              "dstRgb": "#801007",
+              "recolored": true
+            },
+            {
+              "src": 6032,
+              "dst": 1035,
+              "srcRgb": "#503005",
+              "dstRgb": "#503005",
+              "recolored": true
+            },
+            {
+              "src": 7700,
+              "dst": 1035,
+              "srcRgb": "#50401d",
+              "dstRgb": "#50401d",
+              "recolored": true
+            },
+            {
+              "src": 11200,
+              "dst": 11200,
+              "srcRgb": "#f8f00f",
+              "dstRgb": "#f8f00f",
+              "recolored": false
+            }
+          ]
+        },
+        {
+          "id": 162,
+          "missing": false,
+          "faceCount": 84,
+          "slots": [
+            {
+              "src": 8078,
+              "dst": 908,
+              "srcRgb": "#483003",
+              "dstRgb": "#400003",
+              "recolored": true
+            },
+            {
+              "src": 8741,
+              "dst": 1035,
+              "srcRgb": "#807030",
+              "dstRgb": "#a01009",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 176,
+          "missing": false,
+          "faceCount": 60,
+          "slots": [
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 43072,
+              "dst": 9026,
+              "srcRgb": "#88889a",
+              "dstRgb": "#e8c82f",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 8778,
+          "missing": false,
+          "faceCount": 72,
+          "slots": [
+            {
+              "src": 908,
+              "dst": 908,
+              "srcRgb": "#400003",
+              "dstRgb": "#400003",
+              "recolored": false
+            },
+            {
+              "src": 4626,
+              "dst": 908,
+              "srcRgb": "#48301a",
+              "dstRgb": "#400003",
+              "recolored": true
+            },
+            {
+              "src": 25238,
+              "dst": 1035,
+              "srcRgb": "#10582f",
+              "dstRgb": "#185041",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 181,
+          "missing": false,
+          "faceCount": 69,
+          "slots": [
+            {
+              "src": 61,
+              "dst": 61,
+              "srcRgb": "#908086",
+              "dstRgb": "#908086",
+              "recolored": false
+            },
+            {
+              "src": 4626,
+              "dst": 908,
+              "srcRgb": "#48301a",
+              "dstRgb": "#400003",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 4391,
+          "missing": false,
+          "faceCount": 17,
+          "slots": [
+            {
+              "src": 7719,
+              "dst": 908,
+              "srcRgb": "#887032",
+              "dstRgb": "#887032",
+              "recolored": true
+            },
+            {
+              "src": 8084,
+              "dst": 1546,
+              "srcRgb": "#604805",
+              "dstRgb": "#604805",
+              "recolored": true
+            }
+          ]
+        }
+      ]
+    },
+    "Q": {
+      "name": "Black Queen",
+      "base": 1359,
+      "models": [
+        393,
+        368,
+        478,
+        3194,
+        351,
+        356,
+        440,
+        446,
+        3675
+      ],
+      "recolors": [
+        {
+          "src": 25238,
+          "dst": 1035
+        },
+        {
+          "src": 43072,
+          "dst": 1035
+        },
+        {
+          "src": 7056,
+          "dst": 1035
+        },
+        {
+          "src": 6798,
+          "dst": 1035
+        },
+        {
+          "src": 7700,
+          "dst": 1035
+        },
+        {
+          "src": 10004,
+          "dst": 1035
+        },
+        {
+          "src": 0,
+          "dst": 1035
+        },
+        {
+          "src": 4550,
+          "dst": 4550
+        },
+        {
+          "src": 908,
+          "dst": 908
+        },
+        {
+          "src": 929,
+          "dst": 1035
+        },
+        {
+          "src": 11200,
+          "dst": 1035
+        },
+        {
+          "src": 9104,
+          "dst": 1035
+        },
+        {
+          "src": 926,
+          "dst": 1035
+        },
+        {
+          "src": 6032,
+          "dst": 1035
+        },
+        {
+          "src": 12224,
+          "dst": 1035
+        },
+        {
+          "src": 127,
+          "dst": 1035
+        }
+      ],
+      "modelParts": [
+        {
+          "id": 393,
+          "missing": false,
+          "faceCount": 139,
+          "slots": [
+            {
+              "src": 0,
+              "dst": 1035,
+              "srcRgb": "#000001",
+              "dstRgb": "#000001",
+              "recolored": false
+            },
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 6798,
+              "dst": 1035,
+              "srcRgb": "#40300f",
+              "dstRgb": "#585037",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 478,
+          "missing": false,
+          "faceCount": 65,
+          "slots": [
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 7056,
+              "dst": 1035,
+              "srcRgb": "#503005",
+              "dstRgb": "#582017",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 351,
+          "missing": false,
+          "faceCount": 91,
+          "slots": [
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 43072,
+              "dst": 1035,
+              "srcRgb": "#88889a",
+              "dstRgb": "#c8c0c3",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 356,
+          "missing": false,
+          "faceCount": 76,
+          "slots": [
+            {
+              "src": 10004,
+              "dst": 1035,
+              "srcRgb": "#58500e",
+              "dstRgb": "#c8c0c3",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 440,
+          "missing": false,
+          "faceCount": 88,
+          "slots": [
+            {
+              "src": 0,
+              "dst": 1035,
+              "srcRgb": "#000001",
+              "dstRgb": "#000001",
+              "recolored": false
+            },
+            {
+              "src": 908,
+              "dst": 908,
+              "srcRgb": "#400003",
+              "dstRgb": "#400003",
+              "recolored": false
+            },
+            {
+              "src": 25238,
+              "dst": 1035,
+              "srcRgb": "#10582f",
+              "dstRgb": "#582017",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 446,
+          "missing": false,
+          "faceCount": 19,
+          "slots": [
+            {
+              "src": 929,
+              "dst": 1035,
+              "srcRgb": "#901009",
+              "dstRgb": "#901009",
+              "recolored": true
+            },
+            {
+              "src": 11200,
+              "dst": 1035,
+              "srcRgb": "#f8f00f",
+              "dstRgb": "#f8f00f",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 3675,
+          "missing": false,
+          "faceCount": 88,
+          "slots": [
+            {
+              "src": 9104,
+              "dst": 1035,
+              "srcRgb": "#504005",
+              "dstRgb": "#504005",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 481,
+          "missing": false,
+          "faceCount": 160,
+          "slots": [
+            {
+              "src": 926,
+              "dst": 1035,
+              "srcRgb": "#801007",
+              "dstRgb": "#801007",
+              "recolored": true
+            },
+            {
+              "src": 6032,
+              "dst": 1035,
+              "srcRgb": "#503005",
+              "dstRgb": "#503005",
+              "recolored": true
+            },
+            {
+              "src": 7700,
+              "dst": 1035,
+              "srcRgb": "#50401d",
+              "dstRgb": "#c8c0c3",
+              "recolored": true
+            },
+            {
+              "src": 11200,
+              "dst": 1035,
+              "srcRgb": "#f8f00f",
+              "dstRgb": "#f8f00f",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 368,
+          "missing": false,
+          "slots": [
+            {
+              "src": 12224,
+              "dst": 1035,
+              "srcRgb": "#e8f80f",
+              "dstRgb": "#e8f80f",
+              "recolored": true
+            }
+          ],
+          "faceCount": 102
+        },
+        {
+          "id": 3194,
+          "missing": false,
+          "slots": [
+            {
+              "src": 127,
+              "dst": 1035,
+              "srcRgb": "#f8f8fd",
+              "dstRgb": "#f8f8fd",
+              "recolored": true
+            }
+          ],
+          "faceCount": 128
+        }
+      ]
+    },
+    "R": {
+      "name": "Black Rook",
+      "base": 3026,
+      "models": [
+        6146,
+        6148,
+        6150
+      ],
+      "recolors": [
+        {
+          "src": 4521,
+          "dst": 1035
+        },
+        {
+          "src": 4391,
+          "dst": 1035
+        },
+        {
+          "src": 5413,
+          "dst": 1035
+        },
+        {
+          "src": 6435,
+          "dst": 1035
+        },
+        {
+          "src": 8481,
+          "dst": 1035
+        },
+        {
+          "src": 61,
+          "dst": 1035
+        },
+        {
+          "src": 0,
+          "dst": 1035
+        }
+      ],
+      "modelParts": [
+        {
+          "id": 6146,
+          "missing": false,
+          "faceCount": 150,
+          "slots": [
+            {
+              "src": 0,
+              "dst": 1035,
+              "srcRgb": "#000001",
+              "dstRgb": "#000001",
+              "recolored": false
+            },
+            {
+              "src": 61,
+              "dst": 1035,
+              "srcRgb": "#908086",
+              "dstRgb": "#68603f",
+              "recolored": true
+            },
+            {
+              "src": 4391,
+              "dst": 1035,
+              "srcRgb": "#785848",
+              "dstRgb": "#60482f",
+              "recolored": true
+            },
+            {
+              "src": 4521,
+              "dst": 1035,
+              "srcRgb": "#886040",
+              "dstRgb": "#50381d",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 6148,
+          "missing": false,
+          "faceCount": 204,
+          "slots": [
+            {
+              "src": 61,
+              "dst": 1035,
+              "srcRgb": "#908086",
+              "dstRgb": "#68603f",
+              "recolored": true
+            },
+            {
+              "src": 5413,
+              "dst": 1035,
+              "srcRgb": "#705845",
+              "dstRgb": "#60482f",
+              "recolored": true
+            },
+            {
+              "src": 6435,
+              "dst": 1035,
+              "srcRgb": "#685843",
+              "dstRgb": "#584022",
+              "recolored": true
+            },
+            {
+              "src": 8481,
+              "dst": 1035,
+              "srcRgb": "#68603f",
+              "dstRgb": "#50381d",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 6150,
+          "missing": false,
+          "faceCount": 150,
+          "slots": [
+            {
+              "src": 61,
+              "dst": 1035,
+              "srcRgb": "#908086",
+              "dstRgb": "#68603f",
+              "recolored": true
+            },
+            {
+              "src": 4391,
+              "dst": 1035,
+              "srcRgb": "#785848",
+              "dstRgb": "#60482f",
+              "recolored": true
+            },
+            {
+              "src": 5413,
+              "dst": 1035,
+              "srcRgb": "#705845",
+              "dstRgb": "#60482f",
+              "recolored": true
+            },
+            {
+              "src": 6435,
+              "dst": 1035,
+              "srcRgb": "#685843",
+              "dstRgb": "#584022",
+              "recolored": true
+            },
+            {
+              "src": 8481,
+              "dst": 1035,
+              "srcRgb": "#68603f",
+              "dstRgb": "#50381d",
+              "recolored": true
+            }
+          ]
+        }
+      ]
+    },
+    "B": {
+      "name": "Dark wizard",
+      "base": 172,
+      "models": [
+        208,
+        181,
+        251,
+        292,
+        170,
+        176,
+        265,
+        6135,
+        6132
+      ],
+      "recolors": [
+        {
+          "src": 25238,
+          "dst": 1035
+        },
+        {
+          "src": 8741,
+          "dst": 1035
+        },
+        {
+          "src": 6798,
+          "dst": 127
+        },
+        {
+          "src": 0,
+          "dst": 1035
+        },
+        {
+          "src": 4550,
+          "dst": 4550
+        },
+        {
+          "src": 61,
+          "dst": 61
+        },
+        {
+          "src": 4626,
+          "dst": 1035
+        },
+        {
+          "src": 43072,
+          "dst": 43072
+        },
+        {
+          "src": 908,
+          "dst": 908
+        },
+        {
+          "src": 7073,
+          "dst": 7073
+        },
+        {
+          "src": 9019,
+          "dst": 9019
+        },
+        {
+          "src": 49054,
+          "dst": 1035
+        }
+      ],
+      "modelParts": [
+        {
+          "id": 208,
+          "missing": false,
+          "faceCount": 128,
+          "slots": [
+            {
+              "src": 0,
+              "dst": 1035,
+              "srcRgb": "#000001",
+              "dstRgb": "#000001",
+              "recolored": false
+            },
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 8741,
+              "dst": 1035,
+              "srcRgb": "#807030",
+              "dstRgb": "#28281b",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 181,
+          "missing": false,
+          "faceCount": 69,
+          "slots": [
+            {
+              "src": 61,
+              "dst": 61,
+              "srcRgb": "#908086",
+              "dstRgb": "#908086",
+              "recolored": false
+            },
+            {
+              "src": 4626,
+              "dst": 1035,
+              "srcRgb": "#48301a",
+              "dstRgb": "#48301a",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 251,
+          "missing": false,
+          "faceCount": 17,
+          "slots": [
+            {
+              "src": 6798,
+              "dst": 127,
+              "srcRgb": "#40300f",
+              "dstRgb": "#28281b",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 292,
+          "missing": false,
+          "faceCount": 50,
+          "slots": [
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 8741,
+              "dst": 1035,
+              "srcRgb": "#807030",
+              "dstRgb": "#28281b",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 170,
+          "missing": false,
+          "faceCount": 84,
+          "slots": [
+            {
+              "src": 8741,
+              "dst": 1035,
+              "srcRgb": "#807030",
+              "dstRgb": "#28281b",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 176,
+          "missing": false,
+          "faceCount": 60,
+          "slots": [
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 43072,
+              "dst": 43072,
+              "srcRgb": "#88889a",
+              "dstRgb": "#88889a",
+              "recolored": false
+            }
+          ]
+        },
+        {
+          "id": 265,
+          "missing": false,
+          "faceCount": 88,
+          "slots": [
+            {
+              "src": 0,
+              "dst": 1035,
+              "srcRgb": "#000001",
+              "dstRgb": "#000001",
+              "recolored": false
+            },
+            {
+              "src": 908,
+              "dst": 908,
+              "srcRgb": "#400003",
+              "dstRgb": "#400003",
+              "recolored": false
+            },
+            {
+              "src": 25238,
+              "dst": 1035,
+              "srcRgb": "#10582f",
+              "dstRgb": "#28281b",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 6135,
+          "missing": false,
+          "faceCount": 74,
+          "slots": [
+            {
+              "src": 7073,
+              "dst": 7073,
+              "srcRgb": "#906009",
+              "dstRgb": "#906009",
+              "recolored": false
+            },
+            {
+              "src": 9019,
+              "dst": 9019,
+              "srcRgb": "#d8b823",
+              "dstRgb": "#d8b823",
+              "recolored": false
+            },
+            {
+              "src": 49054,
+              "dst": 1035,
+              "srcRgb": "#480087",
+              "dstRgb": "#000001",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 6132,
+          "missing": false,
+          "faceCount": 141,
+          "slots": [
+            {
+              "src": 45,
+              "dst": 45,
+              "srcRgb": "#706868",
+              "dstRgb": "#706868",
+              "recolored": false
+            },
+            {
+              "src": 61,
+              "dst": 61,
+              "srcRgb": "#908086",
+              "dstRgb": "#908086",
+              "recolored": false
+            },
+            {
+              "src": 9019,
+              "dst": 9019,
+              "srcRgb": "#d8b823",
+              "dstRgb": "#d8b823",
+              "recolored": false
+            },
+            {
+              "src": 49054,
+              "dst": 1035,
+              "srcRgb": "#480087",
+              "dstRgb": "#000001",
+              "recolored": true
+            }
+          ]
+        }
+      ]
+    },
+    "N": {
+      "name": "Black Knight",
+      "base": 3348,
+      "models": [
+        11744,
+        306,
+        164,
+        13318,
+        546,
+        268,
+        4954
+      ],
+      "recolors": [
+        {
+          "src": 5400,
+          "dst": 1035
+        },
+        {
+          "src": 5648,
+          "dst": 1035
+        },
+        {
+          "src": 41,
+          "dst": 1035
+        },
+        {
+          "src": 61,
+          "dst": 1035
+        },
+        {
+          "src": 57,
+          "dst": 1035
+        },
+        {
+          "src": 43311,
+          "dst": 2184
+        },
+        {
+          "src": 0,
+          "dst": 1035
+        },
+        {
+          "src": 12,
+          "dst": 1035
+        },
+        {
+          "src": 24,
+          "dst": 1035
+        },
+        {
+          "src": 8741,
+          "dst": 8741
+        },
+        {
+          "src": 5206,
+          "dst": 1035
+        },
+        {
+          "src": 6550,
+          "dst": 6550
+        },
+        {
+          "src": 7110,
+          "dst": 7110
+        }
+      ],
+      "modelParts": [
+        {
+          "id": 11744,
+          "missing": false,
+          "faceCount": 148,
+          "slots": [
+            {
+              "src": 0,
+              "dst": 1035,
+              "srcRgb": "#000001",
+              "dstRgb": "#000001",
+              "recolored": true
+            },
+            {
+              "src": 61,
+              "dst": 1035,
+              "srcRgb": "#908086",
+              "dstRgb": "#d8d0d3",
+              "recolored": true
+            },
+            {
+              "src": 43311,
+              "dst": 2184,
+              "srcRgb": "#50508e",
+              "dstRgb": "#f8f00f",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 306,
+          "missing": false,
+          "faceCount": 196,
+          "slots": [
+            {
+              "src": 12,
+              "dst": 1035,
+              "srcRgb": "#202023",
+              "dstRgb": "#202023",
+              "recolored": true
+            },
+            {
+              "src": 24,
+              "dst": 1035,
+              "srcRgb": "#40383f",
+              "dstRgb": "#40383f",
+              "recolored": true
+            },
+            {
+              "src": 41,
+              "dst": 1035,
+              "srcRgb": "#686060",
+              "dstRgb": "#b8b8b5",
+              "recolored": true
+            },
+            {
+              "src": 61,
+              "dst": 1035,
+              "srcRgb": "#908086",
+              "dstRgb": "#d8d0d3",
+              "recolored": true
+            },
+            {
+              "src": 8741,
+              "dst": 8741,
+              "srcRgb": "#807030",
+              "dstRgb": "#807030",
+              "recolored": false
+            }
+          ]
+        },
+        {
+          "id": 164,
+          "missing": false,
+          "faceCount": 76,
+          "slots": [
+            {
+              "src": 41,
+              "dst": 1035,
+              "srcRgb": "#686060",
+              "dstRgb": "#b8b8b5",
+              "recolored": true
+            },
+            {
+              "src": 61,
+              "dst": 1035,
+              "srcRgb": "#908086",
+              "dstRgb": "#d8d0d3",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 13318,
+          "missing": false,
+          "faceCount": 76,
+          "slots": [
+            {
+              "src": 5206,
+              "dst": 1035,
+              "srcRgb": "#b8b8b5",
+              "dstRgb": "#b8b8b5",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 546,
+          "missing": false,
+          "faceCount": 58,
+          "slots": [
+            {
+              "src": 61,
+              "dst": 1035,
+              "srcRgb": "#908086",
+              "dstRgb": "#d8d0d3",
+              "recolored": true
+            },
+            {
+              "src": 6550,
+              "dst": 6550,
+              "srcRgb": "#504026",
+              "dstRgb": "#504026",
+              "recolored": false
+            },
+            {
+              "src": 7110,
+              "dst": 7110,
+              "srcRgb": "#f8b02f",
+              "dstRgb": "#f8b02f",
+              "recolored": false
+            }
+          ]
+        },
+        {
+          "id": 268,
+          "missing": false,
+          "faceCount": 153,
+          "slots": [
+            {
+              "src": 41,
+              "dst": 1035,
+              "srcRgb": "#686060",
+              "dstRgb": "#b8b8b5",
+              "recolored": true
+            },
+            {
+              "src": 57,
+              "dst": 1035,
+              "srcRgb": "#88787e",
+              "dstRgb": "#d0d0d0",
+              "recolored": true
+            },
+            {
+              "src": 61,
+              "dst": 1035,
+              "srcRgb": "#908086",
+              "dstRgb": "#d8d0d3",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 4954,
+          "missing": false,
+          "faceCount": 113,
+          "slots": [
+            {
+              "src": 61,
+              "dst": 1035,
+              "srcRgb": "#908086",
+              "dstRgb": "#d8d0d3",
+              "recolored": true
+            },
+            {
+              "src": 5400,
+              "dst": 1035,
+              "srcRgb": "#504031",
+              "dstRgb": "#c8c0c3",
+              "recolored": true
+            },
+            {
+              "src": 5648,
+              "dst": 1035,
+              "srcRgb": "#403019",
+              "dstRgb": "#b8b8b5",
+              "recolored": true
+            }
+          ]
+        }
+      ]
+    },
+    "P": {
+      "name": "Black Pawn",
+      "base": 161,
+      "models": [
+        2909,
+        2899,
+        2918
+      ],
+      "modelParts": [
+        {
+          "id": 2909,
+          "missing": false,
+          "faceCount": 148,
+          "slots": [
+            {
+              "src": 908,
+              "dst": 908,
+              "srcRgb": "#400003",
+              "dstRgb": "#400003",
+              "recolored": false
+            },
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 11162,
+              "dst": 1035,
+              "srcRgb": "#787007",
+              "dstRgb": "#787007",
+              "recolored": true
+            },
+            {
+              "src": 22424,
+              "dst": 1035,
+              "srcRgb": "#007009",
+              "dstRgb": "#007009",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 2899,
+          "missing": false,
+          "faceCount": 289,
+          "slots": [
+            {
+              "src": 0,
+              "dst": 1035,
+              "srcRgb": "#000001",
+              "dstRgb": "#000001",
+              "recolored": false
+            },
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 22426,
+              "dst": 1035,
+              "srcRgb": "#007809",
+              "dstRgb": "#007809",
+              "recolored": true
+            }
+          ]
+        },
+        {
+          "id": 2918,
+          "missing": false,
+          "faceCount": 104,
+          "slots": [
+            {
+              "src": 4550,
+              "dst": 4550,
+              "srcRgb": "#c8906d",
+              "dstRgb": "#c8906d",
+              "recolored": false
+            },
+            {
+              "src": 22426,
+              "dst": 1035,
+              "srcRgb": "#007809",
+              "dstRgb": "#007809",
+              "recolored": true
+            }
+          ]
+        }
+      ],
+      "recolors": [
+        {
+          "src": 908,
+          "dst": 908
+        },
+        {
+          "src": 4550,
+          "dst": 4550
+        },
+        {
+          "src": 11162,
+          "dst": 1035
+        },
+        {
+          "src": 22424,
+          "dst": 1035
+        },
+        {
+          "src": 0,
+          "dst": 1035
+        },
+        {
+          "src": 22426,
+          "dst": 1035
+        }
+      ]
+    }
+  }
+}

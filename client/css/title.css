@@ -1,0 +1,217 @@
+#titleScreen {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  overflow: hidden;
+  pointer-events: auto;
+}
+
+#titleScreen.hidden {
+  display: none;
+  pointer-events: none;
+}
+
+.title-stage {
+  position: relative;
+  width: 765px;
+  height: 503px;
+  transform-origin: center center;
+  image-rendering: pixelated;
+}
+
+#titleBg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 765px;
+  height: 503px;
+  pointer-events: none;
+  display: block;
+  z-index: 1;
+}
+
+/* Centered at x=382, y=18 (317 imageTitleLogo position) */
+#titleLogo {
+  position: absolute;
+  left: 382px;
+  top: 18px;
+  transform: translateX(-50%);
+  max-width: 520px;
+  max-height: 150px;
+  width: auto;
+  height: auto;
+  pointer-events: none;
+  z-index: 2;
+  background: transparent;
+}
+
+.title-flames {
+  position: absolute;
+  top: 0;
+  width: 128px;
+  height: 265px;
+  image-rendering: pixelated;
+  pointer-events: none;
+  z-index: 3;
+}
+
+#titleFlamesLeft { left: 0; }
+#titleFlamesRight { left: 637px; }
+
+/* 317 login panel: imageTitle4 at (202, 171), 360×200 */
+.title-login {
+  position: absolute;
+  left: 202px;
+  top: 171px;
+  width: 360px;
+  height: 200px;
+  z-index: 10;
+  background: transparent;
+}
+
+#titleboxImg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 360px;
+  height: 200px;
+  image-rendering: pixelated;
+  pointer-events: none;
+  background: transparent;
+  mix-blend-mode: normal;
+}
+
+.title-login-inner {
+  position: relative;
+  width: 360px;
+  height: 200px;
+  z-index: 4;
+  pointer-events: auto;
+}
+
+/* Welcome: fontBold12.drawStringTaggableCenter at (w/2, h/2 - 20) → y 80 */
+.title-welcome-wrap {
+  position: absolute;
+  left: 0;
+  width: 360px;
+  top: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  pointer-events: none;
+}
+
+#welcomeImg {
+  display: block;
+  image-rendering: pixelated;
+}
+
+.title-welcome-fallback {
+  color: #ffff00;
+  font: bold 12px Arial, Helvetica, sans-serif;
+  text-shadow: 1px 1px 0 #000;
+  margin: 0;
+}
+
+/* 317: fontBold12.drawStringTaggable("Username: …", w/2 - 90, y) — one line */
+.title-user-row {
+  position: absolute;
+  left: 90px;
+  top: 100px;
+  z-index: 6;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0;
+  pointer-events: auto;
+}
+
+.title-field-label {
+  color: #fff;
+  font: bold 12px Arial, Helvetica, sans-serif;
+  text-shadow: 1px 1px 0 #000;
+  margin: 0;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+#username {
+  width: 150px;
+  height: 16px;
+  margin-left: 2px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font: bold 12px Arial, Helvetica, sans-serif;
+  text-shadow: 1px 1px 0 #000;
+  padding: 0;
+}
+
+/* 317 state 0: button center y=h/2+20=120, blit at y-20 → top 100 */
+.title-btn-wrap {
+  position: absolute;
+  top: 128px;
+  width: 146px;
+  height: 40px;
+  z-index: 12;
+}
+
+.title-btn-wrap--online { left: 27px; }
+.title-btn-wrap--solo { left: 187px; }
+
+.title-btn {
+  position: relative;
+  width: 146px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+#playBtnImg,
+#soloBtnImg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 146px;
+  height: 40px;
+  image-rendering: pixelated;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.title-btn-label {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font: bold 12px Arial, Helvetica, sans-serif;
+  text-shadow: 1px 1px 0 #000;
+  text-align: center;
+  pointer-events: none;
+}
+
+.title-btn:disabled { opacity: 0.65; cursor: wait; }
+
+#titleStatus {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 178px;
+  text-align: center;
+  color: #75a9a9;
+  font: 11px Arial, Helvetica, sans-serif;
+  text-shadow: 1px 1px 0 #000;
+  margin: 0;
+}
+
+#titleStatus.error { color: #ff8888; }

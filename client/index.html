@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RuneChess</title>
+  <link rel="stylesheet" href="css/loading.css" />
+  <link rel="stylesheet" href="css/title.css" />
+  <link rel="stylesheet" href="css/game.css" />
+  <script>
+    window.ASSET_BASE = '';
+  </script>
+</head>
+<body>
+  <div id="loader" class="hidden">
+    <div class="loader-title">RuneScape is loading - please wait...</div>
+    <div class="loader-bar-outer">
+      <div class="loader-bar-inner">
+        <div id="loaderFill" class="loader-bar-fill"></div>
+        <div id="loaderStatus" class="loader-bar-text">Starting up</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="titleScreen">
+    <div class="title-stage">
+      <img id="titleBg" alt="" width="765" height="503" />
+      <img id="titleLogo" alt="RuneChess" />
+      <canvas id="titleFlamesLeft" class="title-flames" width="128" height="265"></canvas>
+      <canvas id="titleFlamesRight" class="title-flames" width="128" height="265"></canvas>
+      <div class="title-login">
+        <img id="titleboxImg" alt="" width="360" height="200" />
+        <div class="title-login-inner">
+          <div class="title-welcome-wrap">
+            <img id="welcomeImg" alt="Welcome to RuneChess" style="display:none" />
+            <p class="title-welcome-fallback">Welcome to RuneChess</p>
+          </div>
+          <div class="title-user-row">
+            <label class="title-field-label" for="username">Username:</label>
+            <input id="username" type="text" maxlength="24" autocomplete="username" spellcheck="false" />
+          </div>
+          <div class="title-btn-wrap title-btn-wrap--online">
+            <button id="playBtn" class="title-btn" type="button">
+              <img id="playBtnImg" alt="" width="146" height="40" />
+              <span class="title-btn-label">Play Online</span>
+            </button>
+          </div>
+          <div class="title-btn-wrap title-btn-wrap--solo">
+            <button id="soloBtn" class="title-btn" type="button">
+              <img id="soloBtnImg" alt="" width="146" height="40" />
+              <span class="title-btn-label">Single Player</span>
+            </button>
+          </div>
+          <p id="titleStatus">Enter a name and choose how to play.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="rsOverlay"></div>
+  <div id="rsHover"></div>
+  <div id="rsMenu"></div>
+  <div id="ui"><span id="uiLine">RuneChess</span></div>
+  <canvas id="c"></canvas>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/vendor/three.module.js",
+      "three/addons/": "/vendor/addons/"
+    }
+  }
+  </script>
+  <script>
+    window.addEventListener('error', (e) => {
+      const el = document.getElementById('titleStatus');
+      if (el) { el.textContent = 'Error: ' + (e.message || 'script failed'); el.classList.add('error'); }
+    });
+    window.addEventListener('unhandledrejection', (e) => {
+      const el = document.getElementById('titleStatus');
+      if (el) { el.textContent = 'Error: ' + (e.reason?.message || e.reason); el.classList.add('error'); }
+    });
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
